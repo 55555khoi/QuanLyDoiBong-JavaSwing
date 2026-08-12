@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<projectDescription>
+	<name>Cột Dọc FC</name>
+	<comment></comment>
+	<projects>
+		<project>.BndtoolsJAREditorTempFiles</project>
+		<project>commons-daemon</project>
+		<project>Cột Dọc FC_XepTeamBongDa</project>
+		<project>hi</project>
+		<project>JAVA</project>
+		<project>jfreechart-1.0.19</project>
+		<project>quanlysinhvien</project>
+		<project>Servers</project>
+		<project>Student_DesktopApp</project>
+		<project>TeacherWeb</project>
+		<project>ThiTracNghiem_Desktop</project>
+		<project>ThiTracNghiem_Web</project>
+		<project>XepTeamBongDa</project>
+	</projects>
+	<buildSpec>
+	</buildSpec>
+	<natures>
+	</natures>
+</projectDescription>
